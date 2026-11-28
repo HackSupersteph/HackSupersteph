@@ -31,7 +31,6 @@ My journey in Cyber Security Science has led me to develop a passion for cyberse
 | [Insert Relevant Skills Here] | <a href = "https://google.com"> Vulnerability Assessments |
 | Research Skills, Documentation skills | Ransomware Awareness Mobile Game Application |
 
-
 ## 🛠️ Tools & Technologies
 
 ### 🔎 Threat Intelligence
