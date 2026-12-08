@@ -3,6 +3,7 @@
 
 ## Brief Introduction
 
+
 I am a **Cybersecurity enthusiast and Cyber Security Science graduate** passionate about protecting systems, investigating threats, and continuously learning how technology can be made more secure.
 
 My interests include **Cyber Threat Intelligence, SOC Operations, Threat Hunting, Vulnerability Assessment and Security Research.** I enjoy turning what I learnt into practical projects, labs, and documented investigations.
