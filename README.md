@@ -13,7 +13,7 @@ My interests include **Cyber Threat Intelligence, SOC Operations, Threat Hunting
 This Github documents my cybersecurity projects, labs, scripts, research, and learning journey.
 
 > **Learn. Build. Investigate. Secure**
-> 
+>
 ## Objective
 
 My journey in Cyber Security Science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to build expertise in **Cyber Threat Intelligence, SOC Operations, Threat Hunting and Security Research** by applying cybersecurity concepts to real world scenarios, documenting my findings, and developing solutions that improve security awareness and threat detection.
